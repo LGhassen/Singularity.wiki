@@ -19,31 +19,36 @@ The shader is based on Pim Schreurs’ Interstellar simulation.
 ## General settings
 The resolutions of different cubemaps can be adjusted separately as follows:
 
-`Singularity`
-`{`
-    `Singularity_config`
-    `{`
-        `galaxyCubemapResolution = 2048`
-        `objectCubemapResolution = 2048`
-    `}`
-`}`
+    Singularity
+    {
+        Singularity_config
+        {
+            galaxyCubemapResolution = 2048
+            objectCubemapResolution = 2048
+        }
+    }
 
-GalaxyCubemapResolution:
+
+**GalaxyCubemapResolution**:
+
 The resolution of the “skybox” showing the galaxy, it is the static background, this should be as high as your skybox resolution is, and is inexpensive to set to high values as it’s not re-rendered.
-ObjectCubemapResolution :
+
+**ObjectCubemapResolution **:
+
 The resolution of the dynamic objects around the blackhole, this is used when objects are off-screen but can be seen through the black hole, or when getting really close to the black hole. One face of this cubemap is rendered every frame, so if you have issues with performance turn this down, otherwise turn it up.
 
 ## Config files for black holes
 The mod loads config files using the game’s configNode system.
 The files should have the following structure:
 
-``Singularity``
-``{``
-    ``Singularity_object``
-    ``{``
-        ``key=value``
-    ``}``
-``}``
+    Singularity
+    {
+        Singularity_object
+        {
+            key=value
+        }
+    }
+
 ###Config structure
 Key values to use in your config file:
 
