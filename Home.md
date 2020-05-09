@@ -74,3 +74,50 @@ Once ingame bring up the mod UI using ALT+S (or modifier+S).
 Once you have the UI up, it displays the list of loaded Singularity objects.
 Select one and press “Edit Selected” and you can modify the config and test it ingame.
 Note that Applying will not save your config to the config file, meaning it will be lost if you exit the game or change scenes. Copy it manually and paste it to your config file. You can also print the config to the log file. The config will also be logged when you apply it.
+
+# Sample configs to get you started
+
+Minimal config to turn Mun into a blackhole
+
+Singularity
+{
+    Singularity_object
+    {
+        name = Mun
+        gravity = 200
+        hideCelestialBody = true
+        useAccretionDisk = false
+    }
+}
+
+One to turn Tylo into a "wormhole" to Mun
+
+Singularity
+{
+    Singularity_object
+    {
+        name = Tylo
+        gravity = 200
+        hideCelestialBody = true
+        useAccretionDisk = false
+        wormholeTarget = Mun
+    }
+}
+
+And the Sun into a black hole with accretion disk (provided the texture is there)
+
+Singularity
+{
+    Singularity_object
+    {
+        name = Sun
+        gravity = 200000000
+        hideCelestialBody = true
+        useAccretionDisk = true
+        accretionDiskNormal = -0.5,0,1
+        accretionDiskInnerRadius = 200000000
+        accretionDiskOuterRadius = 6000000000
+        accretionDiskTexturePath=AccretionDisk\disk.png
+        accretionDiskRotationSpeed = -1
+    }
+}
