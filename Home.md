@@ -79,45 +79,45 @@ Note that Applying will not save your config to the config file, meaning it will
 
 Minimal config to turn Mun into a blackhole
 
-Singularity
-{
-    Singularity_object
+    Singularity
     {
-        name = Mun
-        gravity = 200
-        hideCelestialBody = true
-        useAccretionDisk = false
+        Singularity_object
+        {
+            name = Mun
+            gravity = 200
+            hideCelestialBody = true
+            useAccretionDisk = false
+        }
     }
-}
 
 One to turn Tylo into a "wormhole" to Mun
 
-Singularity
-{
-    Singularity_object
+    Singularity
     {
-        name = Tylo
-        gravity = 200
-        hideCelestialBody = true
-        useAccretionDisk = false
-        wormholeTarget = Mun
+        Singularity_object
+        {
+            name = Tylo
+            gravity = 200
+            hideCelestialBody = true
+            useAccretionDisk = false
+            wormholeTarget = Mun
+        }
     }
-}
 
 And the Sun into a black hole with accretion disk (provided the texture is there)
 
-Singularity
-{
-    Singularity_object
+    Singularity
     {
-        name = Sun
-        gravity = 200000000
-        hideCelestialBody = true
-        useAccretionDisk = true
-        accretionDiskNormal = -0.5,0,1
-        accretionDiskInnerRadius = 200000000
-        accretionDiskOuterRadius = 6000000000
-        accretionDiskTexturePath=AccretionDisk\disk.png
-        accretionDiskRotationSpeed = -1
+        Singularity_object
+        {
+            name = Sun
+            gravity = 200000000
+            hideCelestialBody = true
+            useAccretionDisk = true
+            accretionDiskNormal = -0.5,0,1
+            accretionDiskInnerRadius = 200000000
+            accretionDiskOuterRadius = 6000000000
+            accretionDiskTexturePath=AccretionDisk\disk.png
+            accretionDiskRotationSpeed = -1
+        }
     }
-}
