@@ -49,7 +49,7 @@ The files should have the following structure:
         }
     }
 
-###Config structure
+### Config structure
 Key values to use in your config file:
 
 | Variable                   | Description                                                                                                                                                                                                                                                                                                                                                                                                                                | Example                                                                                                              |
