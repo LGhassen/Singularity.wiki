@@ -1,5 +1,15 @@
 Welcome to the Singularity wiki!
 
+- [What is singularity](#what-is-singularity)
+- [How it works](#how-it-works)
+- [Physical accuracy](#physical-accuracy)
+- [Configuration](#configuration)
+  * [General settings](#general-settings)
+  * [Config files for black holes](#config-files-for-black-holes)
+    + [Config structure](#config-structure)
+- [Previewing configuration in-game](#previewing-configuration-in-game)
+- [Sample configs to get you started](#sample-configs-to-get-you-started)
+
 # What is singularity
 
 Singularity is a KSP mod aimed at adding black hole shaders, including gravitational lensing and accretion disk.
